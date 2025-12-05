@@ -8,6 +8,8 @@ import { PanelModule } from "primeng/panel";
 import { PrimeNgModule } from '../prime-ng/prime-ng.module';
 import { OrderComponent } from './pages/order/order.component';
 import { ToggleCasePipe } from './pipes/togle-case.pipe';
+import { canFlyPipe } from './pipes/can-fly.pipe';
+import { SortByPipe } from './pipes/sortBy.pipe';
 
 
 
@@ -18,7 +20,9 @@ import { ToggleCasePipe } from './pipes/togle-case.pipe';
     UncommonPageComponent,
     OrderComponent,
     //Pipes
-    ToggleCasePipe
+    ToggleCasePipe,
+    canFlyPipe,
+    SortByPipe
   ],
   imports: [
     CommonModule,
